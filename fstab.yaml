@@ -1,5 +1,0 @@
-mountpoints:
-  /:
-    url: "https://author-p247602-e2429307.adobeaemcloud.com/bin/franklin.delivery/vlab14us/take2-aem-ue/main"
-    type: "markup"
-    suffix: ".html"
