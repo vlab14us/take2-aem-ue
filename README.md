@@ -2,8 +2,8 @@
 Your project's description...
 
 ## Environments
-- Preview: https://main--{repo}--{owner}.aem.page/
-- Live: https://main--{repo}--{owner}.aem.live/
+- Preview: https://main--take2-aem-ue--vlab14us.aem.page/
+- Live: https://main--take2-aem-ue--vlab14us.aem.live/
 
 ## Documentation
 
