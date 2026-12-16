@@ -12,7 +12,9 @@
     "build:json:models": "merge-json-cli -i \"models/_component-models.json\" -o \"component-models.json\"",
     "build:json:definitions": "merge-json-cli -i \"models/_component-definition.json\" -o \"component-definition.json\"",
     "build:json:filters": "merge-json-cli -i \"models/_component-filters.json\" -o \"component-filters.json\"",
-    "prepare": "husky"
+    "prepare": "husky",
+    "clear-cache": "node hlxAdmin.js cache",
+    "reindex": "node hlxAdmin.js reindex"
   },
   "repository": {
     "type": "git",
@@ -38,6 +40,8 @@
     "stylelint-config-standard": "40.0.0"
   },
   "dependencies": {
-    "@adobe/aem-cli": "^16.22.36"
+    "@adobe/aem-cli": "^16.22.36",
+    "axios": "^1.22.0",
+    "dotenv": "^18.0.10"
   }
 }
